@@ -1,0 +1,6 @@
+# CILQR轨迹跟踪控制依赖
+numpy>=1.19.0
+scipy>=1.5.0
+matplotlib>=3.3.0
+pygame>=2.0.0
+carla>=0.9.14

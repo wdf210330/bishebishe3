@@ -1,0 +1,573 @@
+pygame 2.6.1 (SDL 2.28.4, Python 3.8.20)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+==================================================
+CILQR Trajectory Tracking - CARLA Simulation
+==================================================
+Selected map config: opportunistic_lane_change_blocked_town05 (Town05 受阻条件下的择机变道)
+
+[1/5] Initializing CARLA environment...
+    Map: Carla/Maps/Town05
+    Requested map: Town05
+    Spawn points: 302
+    CARLA no rendering: True
+    Draw green route debug: True
+    Force reload world: True
+
+[2/5] Spawning ego vehicle (start: 299, end: 62)...
+
+[3/5] Initializing CILQR controller...
+    Horizon: 25 steps
+    Max iLQR iterations: 4
+    Target speed: 20.0 km/h
+    Time step: 0.1 s
+    CILQR model overrides:
+      obstacle_safe_dist = 0.8
+      obstacle_violation_weight = 1400.0
+      obstacle_front_cost_distance = 6.0
+      obstacle_return_delay = 4.0
+      obstacle_return_distance = 8.0
+      obstacle_cluster_gap = 16.0
+      obstacle_bypass_speed = 3.0
+      obstacle_slowdown_weight = 30.0
+
+[4/5] Planning route from actual ego position...
+    Scripted vehicle: scheduled (route index=28, trigger_distance=32.00m, start_time=0.00s, duration=120.00s, speed=12.00km/h, motion=offset_follow)
+    Scripted vehicle: scheduled (route index=43, trigger_distance=16.00m, start_time=0.00s, duration=120.00s, speed=11.00km/h, motion=offset_follow)
+
+[debug] Spawn consistency check:
+    chosen_spawn=(143.92, -1.96, yaw=-179.74)
+    actual_vehicle=(143.92, -1.96, yaw=-179.75, v=0.00)
+    route_first=(142.72, -1.97)
+    route_yaw=0.00, heading_error=179.75 deg
+    initial_error=0.00 m
+
+[5/5] Starting simulation...
+--------------------------------------------------
+[agent] step=0, queue_len=185, car_x=143.92, car_y=-1.96, car_yaw=-179.750, car_v=0.000, ref_x=142.72, ref_y=-1.97, ref_yaw=-179.745, ref_v=5.556
+[main] step=0, actual=(143.92, -1.96, yaw=-179.750, v=0.000), pred=(143.92, -1.96, yaw=-179.749, v=0.424), vx=-0.000, vy=-0.000, omega=0.001, obstacles=0, steer_cmd=0.000, acc_cmd=4.238, carla_steer=0.000, throttle=0.241, brake=0.000
+    Trace 0: t=0.10s, acc=-0.000 m/s^2, jerk=-0.001 m/s^3
+    Step 0: pos=(143.9, -2.0), speed=0.0 km/h, dist=361.6m, steer_rate=0.000 rad/s
+    Trace 1: t=0.20s, acc=-0.000 m/s^2, jerk=0.001 m/s^3
+    Trace 2: t=0.30s, acc=-0.000 m/s^2, jerk=-0.000 m/s^3
+    Trace 3: t=0.40s, acc=-0.000 m/s^2, jerk=0.001 m/s^3
+    Trace 4: t=0.50s, acc=-0.000 m/s^2, jerk=-0.000 m/s^3
+    Trace 5: t=0.60s, acc=-0.000 m/s^2, jerk=0.000 m/s^3
+    Trace 6: t=0.70s, acc=-0.000 m/s^2, jerk=0.000 m/s^3
+    Trace 7: t=0.80s, acc=0.000 m/s^2, jerk=0.000 m/s^3
+    Trace 8: t=0.90s, acc=-0.000 m/s^2, jerk=-0.000 m/s^3
+    Trace 9: t=1.00s, acc=-0.000 m/s^2, jerk=-0.000 m/s^3
+    Trace 10: t=1.10s, acc=-0.000 m/s^2, jerk=-0.000 m/s^3
+    Trace 11: t=1.20s, acc=0.000 m/s^2, jerk=0.000 m/s^3
+    Trace 12: t=1.30s, acc=-0.000 m/s^2, jerk=-0.000 m/s^3
+    Trace 13: t=1.40s, acc=0.000 m/s^2, jerk=0.000 m/s^3
+    Trace 14: t=1.50s, acc=0.000 m/s^2, jerk=0.000 m/s^3
+    Trace 15: t=1.60s, acc=-0.000 m/s^2, jerk=-0.000 m/s^3
+    Trace 16: t=1.70s, acc=0.000 m/s^2, jerk=0.000 m/s^3
+    Trace 17: t=1.80s, acc=10.000 m/s^2, jerk=100.000 m/s^3
+    Trace 18: t=1.90s, acc=6.103 m/s^2, jerk=-38.972 m/s^3
+    Trace 19: t=2.00s, acc=2.692 m/s^2, jerk=-34.109 m/s^3
+    Trace 20: t=2.10s, acc=2.478 m/s^2, jerk=-2.140 m/s^3
+    Trace 21: t=2.20s, acc=2.529 m/s^2, jerk=0.512 m/s^3
+    Trace 22: t=2.30s, acc=2.653 m/s^2, jerk=1.234 m/s^3
+    Trace 23: t=2.40s, acc=2.722 m/s^2, jerk=0.690 m/s^3
+    Trace 24: t=2.50s, acc=2.702 m/s^2, jerk=-0.199 m/s^3
+[agent] step=25, queue_len=185, car_x=142.24, car_y=-1.97, car_yaw=-179.633, car_v=3.280, ref_x=142.24, ref_y=-1.97, ref_yaw=-179.745, ref_v=5.556
+[main] step=25, actual=(141.89, -1.97, yaw=-179.645, v=3.540), pred=(141.91, -1.97, yaw=-179.676, v=3.707), vx=-3.540, vy=-0.017, omega=-0.612, obstacles=0, steer_cmd=-0.001, acc_cmd=4.270, carla_steer=-0.002, throttle=0.500, brake=0.000
+    Trace 25: t=2.60s, acc=2.597 m/s^2, jerk=-1.048 m/s^3
+    Trace 26: t=2.70s, acc=2.517 m/s^2, jerk=-0.797 m/s^3
+    Trace 27: t=2.80s, acc=2.516 m/s^2, jerk=-0.015 m/s^3
+    Trace 28: t=2.90s, acc=2.246 m/s^2, jerk=-2.692 m/s^3
+    Trace 29: t=3.00s, acc=1.699 m/s^2, jerk=-5.479 m/s^3
+    Trace 30: t=3.10s, acc=1.135 m/s^2, jerk=-5.631 m/s^3
+    Trace 31: t=3.20s, acc=0.757 m/s^2, jerk=-3.788 m/s^3
+    Trace 32: t=3.30s, acc=0.564 m/s^2, jerk=-1.924 m/s^3
+    Trace 33: t=3.40s, acc=0.482 m/s^2, jerk=-0.822 m/s^3
+    Trace 34: t=3.50s, acc=0.439 m/s^2, jerk=-0.436 m/s^3
+    Trace 35: t=3.60s, acc=0.394 m/s^2, jerk=-0.441 m/s^3
+    Trace 36: t=3.70s, acc=0.340 m/s^2, jerk=-0.540 m/s^3
+    Trace 37: t=3.80s, acc=0.282 m/s^2, jerk=-0.580 m/s^3
+    Trace 38: t=3.90s, acc=0.229 m/s^2, jerk=-0.537 m/s^3
+    Trace 39: t=4.00s, acc=0.196 m/s^2, jerk=-0.324 m/s^3
+    Trace 40: t=4.10s, acc=0.159 m/s^2, jerk=-0.373 m/s^3
+    Trace 41: t=4.20s, acc=0.120 m/s^2, jerk=-0.390 m/s^3
+    Trace 42: t=4.30s, acc=0.095 m/s^2, jerk=-0.247 m/s^3
+    Trace 43: t=4.40s, acc=0.080 m/s^2, jerk=-0.156 m/s^3
+    Trace 44: t=4.50s, acc=0.068 m/s^2, jerk=-0.114 m/s^3
+    Trace 45: t=4.60s, acc=0.058 m/s^2, jerk=-0.099 m/s^3
+    Trace 46: t=4.70s, acc=0.049 m/s^2, jerk=-0.092 m/s^3
+    Trace 47: t=4.80s, acc=0.041 m/s^2, jerk=-0.084 m/s^3
+    Trace 48: t=4.90s, acc=0.033 m/s^2, jerk=-0.073 m/s^3
+    Trace 49: t=5.00s, acc=0.027 m/s^2, jerk=-0.061 m/s^3
+[agent] step=50, queue_len=179, car_x=130.56, car_y=-2.02, car_yaw=-179.749, car_v=4.993, ref_x=130.56, ref_y=-2.02, ref_yaw=-179.745, ref_v=5.556
+[main] step=50, actual=(130.06, -2.02, yaw=-179.748, v=4.995), pred=(130.06, -2.02, yaw=-179.748, v=5.088), vx=-4.995, vy=-0.022, omega=0.005, obstacles=0, steer_cmd=0.000, acc_cmd=0.955, carla_steer=0.000, throttle=0.255, brake=0.000
+    Trace 50: t=5.10s, acc=0.022 m/s^2, jerk=-0.049 m/s^3
+    Step 50: pos=(130.1, -2.0), speed=18.0 km/h, dist=347.7m, steer_rate=-0.000 rad/s
+    Trace 51: t=5.20s, acc=0.018 m/s^2, jerk=-0.039 m/s^3
+    Trace 52: t=5.30s, acc=0.015 m/s^2, jerk=-0.032 m/s^3
+    Trace 53: t=5.40s, acc=0.013 m/s^2, jerk=-0.026 m/s^3
+    Trace 54: t=5.50s, acc=0.013 m/s^2, jerk=0.007 m/s^3
+    Trace 55: t=5.60s, acc=-0.013 m/s^2, jerk=-0.259 m/s^3
+    Trace 56: t=5.70s, acc=0.007 m/s^2, jerk=0.194 m/s^3
+    Trace 57: t=5.80s, acc=0.001 m/s^2, jerk=-0.058 m/s^3
+    Trace 58: t=5.90s, acc=0.006 m/s^2, jerk=0.045 m/s^3
+    Trace 59: t=6.00s, acc=0.002 m/s^2, jerk=-0.033 m/s^3
+    Trace 60: t=6.10s, acc=-0.112 m/s^2, jerk=-1.146 m/s^3
+    Trace 61: t=6.20s, acc=0.118 m/s^2, jerk=2.300 m/s^3
+    Trace 62: t=6.30s, acc=-0.220 m/s^2, jerk=-3.374 m/s^3
+    Trace 63: t=6.40s, acc=0.211 m/s^2, jerk=4.309 m/s^3
+    Trace 64: t=6.50s, acc=0.004 m/s^2, jerk=-2.068 m/s^3
+    Trace 65: t=6.60s, acc=0.019 m/s^2, jerk=0.148 m/s^3
+    Trace 66: t=6.70s, acc=-0.194 m/s^2, jerk=-2.133 m/s^3
+    Trace 67: t=6.80s, acc=0.221 m/s^2, jerk=4.153 m/s^3
+    Trace 68: t=6.90s, acc=-0.153 m/s^2, jerk=-3.739 m/s^3
+    Trace 69: t=7.00s, acc=0.032 m/s^2, jerk=1.846 m/s^3
+    Scripted vehicle triggered (route index=28, time=7.00s, route_distance=31.52m)
+    Scripted vehicle spawned (route index=28, time=7.00s)
+    Trace 70: t=7.10s, acc=-0.153 m/s^2, jerk=-1.851 m/s^3
+    Trace 71: t=7.20s, acc=-0.053 m/s^2, jerk=1.003 m/s^3
+    Trace 72: t=7.30s, acc=-0.037 m/s^2, jerk=0.160 m/s^3
+    Trace 73: t=7.40s, acc=0.397 m/s^2, jerk=4.340 m/s^3
+    Trace 74: t=7.50s, acc=-0.035 m/s^2, jerk=-4.317 m/s^3
+[ref] step=75, current_s=0.00, current_lat=-0.00, active_lat=3.50, clusters=[27.7,32.1] lat=3.50
+[ref0] step=75, path_s=0.00, ref_lat=0.00, ref_speed=5.556
+[agent] step=75, queue_len=173, car_x=117.57, car_y=-2.08, car_yaw=-179.813, car_v=5.006, ref_x=117.57, ref_y=-2.08, ref_yaw=-179.701, ref_v=5.556
+[main] step=75, actual=(117.07, -2.08, yaw=-179.755, v=4.997), pred=(117.07, -2.08, yaw=-179.930, v=5.100), vx=-4.996, vy=-0.042, omega=0.797, obstacles=1, steer_cmd=0.005, acc_cmd=0.936, carla_steer=0.008, throttle=0.250, brake=0.000
+    Trace 75: t=7.60s, acc=-0.094 m/s^2, jerk=-0.592 m/s^3
+    Trace 76: t=7.70s, acc=-0.145 m/s^2, jerk=-0.514 m/s^3
+    Trace 77: t=7.80s, acc=-0.729 m/s^2, jerk=-5.837 m/s^3
+    Trace 78: t=7.90s, acc=1.084 m/s^2, jerk=18.124 m/s^3
+    Trace 79: t=8.00s, acc=-0.166 m/s^2, jerk=-12.495 m/s^3
+    Trace 80: t=8.10s, acc=-0.003 m/s^2, jerk=1.630 m/s^3
+    Trace 81: t=8.20s, acc=-0.090 m/s^2, jerk=-0.868 m/s^3
+    Trace 82: t=8.30s, acc=-0.072 m/s^2, jerk=0.175 m/s^3
+    Trace 83: t=8.40s, acc=0.244 m/s^2, jerk=3.161 m/s^3
+    Trace 84: t=8.50s, acc=0.081 m/s^2, jerk=-1.633 m/s^3
+    Trace 85: t=8.60s, acc=-0.121 m/s^2, jerk=-2.014 m/s^3
+    Trace 86: t=8.70s, acc=-0.409 m/s^2, jerk=-2.886 m/s^3
+    Trace 87: t=8.80s, acc=0.188 m/s^2, jerk=5.973 m/s^3
+    Trace 88: t=8.90s, acc=0.093 m/s^2, jerk=-0.944 m/s^3
+    Trace 89: t=9.00s, acc=0.040 m/s^2, jerk=-0.530 m/s^3
+    Trace 90: t=9.10s, acc=0.042 m/s^2, jerk=0.014 m/s^3
+    Trace 91: t=9.20s, acc=0.071 m/s^2, jerk=0.291 m/s^3
+    Trace 92: t=9.30s, acc=-0.191 m/s^2, jerk=-2.625 m/s^3
+    Trace 93: t=9.40s, acc=0.293 m/s^2, jerk=4.841 m/s^3
+    Trace 94: t=9.50s, acc=-0.232 m/s^2, jerk=-5.247 m/s^3
+    Trace 95: t=9.60s, acc=0.058 m/s^2, jerk=2.900 m/s^3
+    Trace 96: t=9.70s, acc=0.049 m/s^2, jerk=-0.087 m/s^3
+    Trace 97: t=9.80s, acc=-0.061 m/s^2, jerk=-1.097 m/s^3
+    Trace 98: t=9.90s, acc=0.002 m/s^2, jerk=0.621 m/s^3
+    Trace 99: t=10.00s, acc=-0.089 m/s^2, jerk=-0.908 m/s^3
+[ref] step=100, current_s=0.00, current_lat=-0.01, active_lat=3.50, clusters=[23.5,27.9] lat=3.50
+[ref0] step=100, path_s=0.00, ref_lat=0.00, ref_speed=5.556
+[agent] step=100, queue_len=166, car_x=105.08, car_y=-2.01, car_yaw=178.517, car_v=4.990, ref_x=105.08, ref_y=-2.01, ref_yaw=178.148, ref_v=5.556
+[main] step=100, actual=(104.58, -1.99, yaw=178.221, v=5.004), pred=(104.58, -2.00, yaw=178.291, v=5.086), vx=-4.998, vy=0.238, omega=-3.595, obstacles=1, steer_cmd=-0.021, acc_cmd=0.956, carla_steer=-0.030, throttle=0.264, brake=0.000
+    Trace 100: t=10.10s, acc=0.134 m/s^2, jerk=2.233 m/s^3
+    Step 100: pos=(104.6, -2.0), speed=18.0 km/h, dist=322.2m, steer_rate=-0.056 rad/s
+    Trace 101: t=10.20s, acc=-0.213 m/s^2, jerk=-3.470 m/s^3
+    Trace 102: t=10.30s, acc=0.198 m/s^2, jerk=4.111 m/s^3
+    Trace 103: t=10.40s, acc=0.043 m/s^2, jerk=-1.554 m/s^3
+    Trace 104: t=10.50s, acc=-0.375 m/s^2, jerk=-4.173 m/s^3
+    Trace 105: t=10.60s, acc=0.135 m/s^2, jerk=5.098 m/s^3
+    Trace 106: t=10.70s, acc=0.234 m/s^2, jerk=0.992 m/s^3
+    Trace 107: t=10.80s, acc=-0.079 m/s^2, jerk=-3.134 m/s^3
+    Trace 108: t=10.90s, acc=-0.113 m/s^2, jerk=-0.340 m/s^3
+    Trace 109: t=11.00s, acc=0.191 m/s^2, jerk=3.036 m/s^3
+    Trace 110: t=11.10s, acc=-0.015 m/s^2, jerk=-2.061 m/s^3
+    Trace 111: t=11.20s, acc=-0.022 m/s^2, jerk=-0.061 m/s^3
+    Trace 112: t=11.30s, acc=0.005 m/s^2, jerk=0.265 m/s^3
+    Trace 113: t=11.40s, acc=0.027 m/s^2, jerk=0.215 m/s^3
+    Trace 114: t=11.50s, acc=0.002 m/s^2, jerk=-0.249 m/s^3
+    Trace 115: t=11.60s, acc=-0.215 m/s^2, jerk=-2.169 m/s^3
+    Trace 116: t=11.70s, acc=0.251 m/s^2, jerk=4.666 m/s^3
+    Trace 117: t=11.80s, acc=-0.001 m/s^2, jerk=-2.526 m/s^3
+    Trace 118: t=11.90s, acc=-0.221 m/s^2, jerk=-2.195 m/s^3
+    Trace 119: t=12.00s, acc=0.299 m/s^2, jerk=5.193 m/s^3
+    Trace 120: t=12.10s, acc=-0.093 m/s^2, jerk=-3.921 m/s^3
+    Trace 121: t=12.20s, acc=0.027 m/s^2, jerk=1.206 m/s^3
+    Trace 122: t=12.30s, acc=-0.181 m/s^2, jerk=-2.086 m/s^3
+    Trace 123: t=12.40s, acc=0.204 m/s^2, jerk=3.859 m/s^3
+    Trace 124: t=12.50s, acc=-0.036 m/s^2, jerk=-2.402 m/s^3
+[ref] step=125, current_s=0.00, current_lat=0.59, active_lat=3.50, clusters=[19.4,23.8] lat=3.50
+[offset] step=125, path_s=0.00, bounds=(0.47,0.47), profile=0.13, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[19.4,23.8], ratio=0.25
+[offset] step=125, path_s=0.00, bounds=(0.47,0.47), profile=0.13, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[19.4,23.8], ratio=0.25
+[offset] step=125, path_s=0.00, bounds=(0.47,0.47), profile=0.13, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[19.4,23.8], ratio=0.25
+[ref0] step=125, path_s=0.00, ref_lat=0.06, ref_speed=5.556
+[offset] step=125, path_s=0.00, bounds=(0.47,0.47), profile=0.13, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[19.4,23.8], ratio=0.25
+[offset] step=125, path_s=0.00, bounds=(0.47,0.47), profile=0.13, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[19.4,23.8], ratio=0.25
+[offset] step=125, path_s=0.00, bounds=(0.47,0.47), profile=0.13, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[19.4,23.8], ratio=0.25
+[offset] step=125, path_s=0.00, bounds=(0.47,0.47), profile=0.13, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[19.4,23.8], ratio=0.25
+[offset] step=125, path_s=0.00, bounds=(0.47,0.47), profile=0.13, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[19.4,23.8], ratio=0.25
+[offset] step=125, path_s=0.00, bounds=(0.47,0.47), profile=0.13, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[19.4,23.8], ratio=0.25
+[offset] step=125, path_s=0.00, bounds=(0.47,0.47), profile=0.13, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[19.4,23.8], ratio=0.25
+[offset] step=125, path_s=0.00, bounds=(0.47,0.47), profile=0.13, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[19.4,23.8], ratio=0.25
+[offset] step=125, path_s=0.00, bounds=(0.47,0.47), profile=0.13, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[19.4,23.8], ratio=0.25
+[offset] step=125, path_s=0.00, bounds=(0.47,0.47), profile=0.13, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[19.4,23.8], ratio=0.25
+[agent] step=125, queue_len=160, car_x=92.62, car_y=-2.13, car_yaw=-174.115, car_v=5.009, ref_x=92.62, ref_y=-2.13, ref_yaw=-163.709, ref_v=5.556
+[main] step=125, actual=(92.12, -2.20, yaw=-173.173, v=5.006), pred=(92.12, -2.18, yaw=-173.145, v=5.104), vx=-4.936, vy=-0.835, omega=9.303, obstacles=1, steer_cmd=0.062, acc_cmd=0.955, carla_steer=0.089, throttle=0.259, brake=0.000
+    Trace 125: t=12.60s, acc=-0.025 m/s^2, jerk=0.109 m/s^3
+    Trace 126: t=12.70s, acc=-0.055 m/s^2, jerk=-0.304 m/s^3
+    Trace 127: t=12.80s, acc=0.046 m/s^2, jerk=1.015 m/s^3
+    Trace 128: t=12.90s, acc=0.079 m/s^2, jerk=0.330 m/s^3
+    Trace 129: t=13.00s, acc=-0.012 m/s^2, jerk=-0.913 m/s^3
+    Trace 130: t=13.10s, acc=-0.328 m/s^2, jerk=-3.157 m/s^3
+    Trace 131: t=13.20s, acc=0.013 m/s^2, jerk=3.407 m/s^3
+    Trace 132: t=13.30s, acc=-0.148 m/s^2, jerk=-1.610 m/s^3
+    Trace 133: t=13.40s, acc=-0.356 m/s^2, jerk=-2.078 m/s^3
+    Trace 134: t=13.50s, acc=0.735 m/s^2, jerk=10.905 m/s^3
+    Trace 135: t=13.60s, acc=0.104 m/s^2, jerk=-6.309 m/s^3
+    Trace 136: t=13.70s, acc=-0.313 m/s^2, jerk=-4.168 m/s^3
+    Trace 137: t=13.80s, acc=0.007 m/s^2, jerk=3.197 m/s^3
+    Trace 138: t=13.90s, acc=0.205 m/s^2, jerk=1.979 m/s^3
+    Trace 139: t=14.00s, acc=-0.031 m/s^2, jerk=-2.354 m/s^3
+    Trace 140: t=14.10s, acc=0.091 m/s^2, jerk=1.213 m/s^3
+    Trace 141: t=14.20s, acc=-0.006 m/s^2, jerk=-0.964 m/s^3
+    Trace 142: t=14.30s, acc=-0.140 m/s^2, jerk=-1.338 m/s^3
+    Trace 143: t=14.40s, acc=-0.070 m/s^2, jerk=0.696 m/s^3
+    Trace 144: t=14.50s, acc=0.088 m/s^2, jerk=1.579 m/s^3
+    Trace 145: t=14.60s, acc=-0.029 m/s^2, jerk=-1.172 m/s^3
+    Trace 146: t=14.70s, acc=0.070 m/s^2, jerk=0.995 m/s^3
+    Trace 147: t=14.80s, acc=0.048 m/s^2, jerk=-0.225 m/s^3
+    Trace 148: t=14.90s, acc=-0.020 m/s^2, jerk=-0.674 m/s^3
+    Trace 149: t=15.00s, acc=0.009 m/s^2, jerk=0.291 m/s^3
+[ref] step=150, current_s=0.00, current_lat=1.88, active_lat=3.50, clusters=[15.3,19.7] lat=3.50
+[offset] step=150, path_s=0.00, bounds=(3.97,0.47), profile=0.54, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[15.3,19.7], ratio=0.25
+[offset] step=150, path_s=0.00, bounds=(3.97,0.47), profile=0.54, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[15.3,19.7], ratio=0.25
+[offset] step=150, path_s=0.00, bounds=(3.97,0.47), profile=0.54, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[15.3,19.7], ratio=0.25
+[ref0] step=150, path_s=0.00, ref_lat=1.30, ref_speed=5.556
+[offset] step=150, path_s=0.00, bounds=(3.97,0.47), profile=0.54, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[15.3,19.7], ratio=0.25
+[offset] step=150, path_s=0.00, bounds=(3.97,0.47), profile=0.54, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[15.3,19.7], ratio=0.25
+[offset] step=150, path_s=0.00, bounds=(3.97,0.47), profile=0.54, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[15.3,19.7], ratio=0.25
+[offset] step=150, path_s=0.00, bounds=(3.97,0.47), profile=0.54, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[15.3,19.7], ratio=0.25
+[offset] step=150, path_s=0.00, bounds=(3.97,0.47), profile=0.54, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[15.3,19.7], ratio=0.25
+[offset] step=150, path_s=0.00, bounds=(3.97,0.47), profile=0.54, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[15.3,19.7], ratio=0.25
+[offset] step=150, path_s=0.00, bounds=(3.97,0.47), profile=0.54, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[15.3,19.7], ratio=0.25
+[offset] step=150, path_s=0.00, bounds=(3.97,0.47), profile=0.54, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[15.3,19.7], ratio=0.25
+[offset] step=150, path_s=0.00, bounds=(3.97,0.47), profile=0.54, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[15.3,19.7], ratio=0.25
+[offset] step=150, path_s=0.00, bounds=(3.97,0.47), profile=0.54, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[15.3,19.7], ratio=0.25
+[agent] step=150, queue_len=153, car_x=80.20, car_y=-3.47, car_yaw=-176.260, car_v=5.005, ref_x=80.20, ref_y=-3.47, ref_yaw=-169.412, ref_v=5.556
+[main] step=150, actual=(79.70, -3.50, yaw=-176.403, v=5.006), pred=(79.70, -3.50, yaw=-176.441, v=5.098), vx=-4.999, vy=-0.274, omega=-1.530, obstacles=1, steer_cmd=-0.010, acc_cmd=0.934, carla_steer=-0.014, throttle=0.254, brake=0.000
+    Trace 150: t=15.10s, acc=0.013 m/s^2, jerk=0.039 m/s^3
+    Step 150: pos=(79.7, -3.5), speed=18.0 km/h, dist=297.4m, steer_rate=0.018 rad/s
+    Trace 151: t=15.20s, acc=-0.041 m/s^2, jerk=-0.544 m/s^3
+    Trace 152: t=15.30s, acc=-0.193 m/s^2, jerk=-1.514 m/s^3
+    Trace 153: t=15.40s, acc=0.217 m/s^2, jerk=4.095 m/s^3
+    Trace 154: t=15.50s, acc=-0.027 m/s^2, jerk=-2.440 m/s^3
+    Trace 155: t=15.60s, acc=-0.130 m/s^2, jerk=-1.033 m/s^3
+    Trace 156: t=15.70s, acc=0.219 m/s^2, jerk=3.496 m/s^3
+    Scripted vehicle triggered (route index=43, time=15.70s, route_distance=15.64m)
+    Scripted vehicle spawned (route index=43, time=15.70s)
+    Trace 157: t=15.80s, acc=-0.119 m/s^2, jerk=-3.379 m/s^3
+    Trace 158: t=15.90s, acc=-0.110 m/s^2, jerk=0.090 m/s^3
+    Trace 159: t=16.00s, acc=0.019 m/s^2, jerk=1.282 m/s^3
+    Trace 160: t=16.10s, acc=-0.040 m/s^2, jerk=-0.587 m/s^3
+    Trace 161: t=16.20s, acc=0.203 m/s^2, jerk=2.430 m/s^3
+    Trace 162: t=16.30s, acc=-0.391 m/s^2, jerk=-5.940 m/s^3
+    Trace 163: t=16.40s, acc=0.430 m/s^2, jerk=8.211 m/s^3
+    Trace 164: t=16.50s, acc=-0.046 m/s^2, jerk=-4.764 m/s^3
+    Trace 165: t=16.60s, acc=-0.116 m/s^2, jerk=-0.692 m/s^3
+    Trace 166: t=16.70s, acc=0.087 m/s^2, jerk=2.025 m/s^3
+    Trace 167: t=16.80s, acc=-0.049 m/s^2, jerk=-1.354 m/s^3
+    Trace 168: t=16.90s, acc=0.044 m/s^2, jerk=0.923 m/s^3
+    Trace 169: t=17.00s, acc=-0.029 m/s^2, jerk=-0.728 m/s^3
+    Trace 170: t=17.10s, acc=-0.045 m/s^2, jerk=-0.164 m/s^3
+    Trace 171: t=17.20s, acc=-0.190 m/s^2, jerk=-1.445 m/s^3
+    Trace 172: t=17.30s, acc=-0.282 m/s^2, jerk=-0.922 m/s^3
+    Trace 173: t=17.40s, acc=-0.325 m/s^2, jerk=-0.432 m/s^3
+    Trace 174: t=17.50s, acc=-0.343 m/s^2, jerk=-0.175 m/s^3
+[ref] step=175, current_s=0.00, current_lat=2.38, active_lat=3.50, clusters=[9.2,15.0] lat=3.50
+[offset] step=175, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[9.2,15.0], ratio=0.25
+[offset] step=175, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[9.2,15.0], ratio=0.25
+[offset] step=175, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[9.2,15.0], ratio=0.25
+[ref0] step=175, path_s=0.00, ref_lat=2.40, ref_speed=5.556
+[offset] step=175, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[9.2,15.0], ratio=0.25
+[offset] step=175, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[9.2,15.0], ratio=0.25
+[offset] step=175, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[9.2,15.0], ratio=0.25
+[offset] step=175, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[9.2,15.0], ratio=0.25
+[offset] step=175, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[9.2,15.0], ratio=0.25
+[offset] step=175, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[9.2,15.0], ratio=0.25
+[offset] step=175, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[9.2,15.0], ratio=0.25
+[offset] step=175, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[9.2,15.0], ratio=0.25
+[offset] step=175, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[9.2,15.0], ratio=0.25
+[offset] step=175, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[9.2,15.0], ratio=0.25
+[agent] step=175, queue_len=147, car_x=67.25, car_y=-4.02, car_yaw=-178.750, car_v=4.880, ref_x=67.25, ref_y=-4.02, ref_yaw=-179.721, ref_v=5.556
+[main] step=175, actual=(66.76, -4.03, yaw=-178.824, v=4.846), pred=(66.76, -4.03, yaw=-178.839, v=4.940), vx=-4.845, vy=-0.081, omega=-0.697, obstacles=2, steer_cmd=-0.005, acc_cmd=0.598, carla_steer=-0.007, throttle=0.205, brake=0.000
+    Trace 175: t=17.60s, acc=-0.349 m/s^2, jerk=-0.058 m/s^3
+    Trace 176: t=17.70s, acc=-0.353 m/s^2, jerk=-0.047 m/s^3
+    Trace 177: t=17.80s, acc=-0.362 m/s^2, jerk=-0.083 m/s^3
+    Trace 178: t=17.90s, acc=-0.369 m/s^2, jerk=-0.071 m/s^3
+    Trace 179: t=18.00s, acc=-0.376 m/s^2, jerk=-0.074 m/s^3
+    Trace 180: t=18.10s, acc=-0.398 m/s^2, jerk=-0.216 m/s^3
+    Trace 181: t=18.20s, acc=-0.429 m/s^2, jerk=-0.313 m/s^3
+    Trace 182: t=18.30s, acc=-0.453 m/s^2, jerk=-0.238 m/s^3
+    Trace 183: t=18.40s, acc=-0.487 m/s^2, jerk=-0.348 m/s^3
+    Trace 184: t=18.50s, acc=-0.536 m/s^2, jerk=-0.485 m/s^3
+    Trace 185: t=18.60s, acc=-0.558 m/s^2, jerk=-0.217 m/s^3
+    Trace 186: t=18.70s, acc=-0.576 m/s^2, jerk=-0.185 m/s^3
+    Trace 187: t=18.80s, acc=-0.588 m/s^2, jerk=-0.123 m/s^3
+    Trace 188: t=18.90s, acc=-0.575 m/s^2, jerk=0.139 m/s^3
+    Trace 189: t=19.00s, acc=-0.546 m/s^2, jerk=0.285 m/s^3
+    Trace 190: t=19.10s, acc=-0.516 m/s^2, jerk=0.306 m/s^3
+    Trace 191: t=19.20s, acc=-0.490 m/s^2, jerk=0.252 m/s^3
+    Trace 192: t=19.30s, acc=-0.472 m/s^2, jerk=0.186 m/s^3
+    Trace 193: t=19.40s, acc=-0.458 m/s^2, jerk=0.141 m/s^3
+    Trace 194: t=19.50s, acc=-0.445 m/s^2, jerk=0.125 m/s^3
+    Trace 195: t=19.60s, acc=-0.432 m/s^2, jerk=0.135 m/s^3
+    Trace 196: t=19.70s, acc=-0.418 m/s^2, jerk=0.132 m/s^3
+    Trace 197: t=19.80s, acc=-0.404 m/s^2, jerk=0.147 m/s^3
+    Trace 198: t=19.90s, acc=-0.459 m/s^2, jerk=-0.556 m/s^3
+    Trace 199: t=20.00s, acc=-0.534 m/s^2, jerk=-0.744 m/s^3
+[ref] step=200, current_s=0.00, current_lat=2.40, active_lat=2.40, clusters=[6.0,12.6] lat=3.50
+[offset] step=200, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[6.0,12.6], ratio=0.25
+[offset] step=200, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[6.0,12.6], ratio=0.25
+[offset] step=200, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[6.0,12.6], ratio=0.25
+[ref0] step=200, path_s=0.00, ref_lat=2.40, ref_speed=5.556
+[offset] step=200, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[6.0,12.6], ratio=0.25
+[offset] step=200, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[6.0,12.6], ratio=0.25
+[offset] step=200, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[6.0,12.6], ratio=0.25
+[offset] step=200, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[6.0,12.6], ratio=0.25
+[offset] step=200, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[6.0,12.6], ratio=0.25
+[offset] step=200, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[6.0,12.6], ratio=0.25
+[offset] step=200, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[6.0,12.6], ratio=0.25
+[offset] step=200, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[6.0,12.6], ratio=0.25
+[offset] step=200, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[6.0,12.6], ratio=0.25
+[offset] step=200, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[6.0,12.6], ratio=0.25
+[agent] step=200, queue_len=141, car_x=56.45, car_y=-4.09, car_yaw=-179.625, car_v=3.722, ref_x=56.45, ref_y=-4.09, ref_yaw=-179.750, ref_v=5.556
+[main] step=200, actual=(56.08, -4.11, yaw=-179.074, v=3.674), pred=(56.08, -4.09, yaw=-179.506, v=3.760), vx=-3.666, vy=-0.244, omega=6.387, obstacles=2, steer_cmd=0.063, acc_cmd=0.380, carla_steer=0.090, throttle=0.178, brake=0.000
+    Trace 200: t=20.10s, acc=-0.481 m/s^2, jerk=0.527 m/s^3
+    Step 200: pos=(56.1, -4.1), speed=13.2 km/h, dist=273.7m, steer_rate=0.486 rad/s
+    Trace 201: t=20.20s, acc=-0.219 m/s^2, jerk=2.625 m/s^3
+    Trace 202: t=20.30s, acc=0.081 m/s^2, jerk=2.994 m/s^3
+    Trace 203: t=20.40s, acc=0.161 m/s^2, jerk=0.800 m/s^3
+    Trace 204: t=20.50s, acc=0.122 m/s^2, jerk=-0.385 m/s^3
+    Trace 205: t=20.60s, acc=0.047 m/s^2, jerk=-0.750 m/s^3
+    Trace 206: t=20.70s, acc=0.001 m/s^2, jerk=-0.464 m/s^3
+    Trace 207: t=20.80s, acc=0.075 m/s^2, jerk=0.742 m/s^3
+    Trace 208: t=20.90s, acc=0.083 m/s^2, jerk=0.078 m/s^3
+    Trace 209: t=21.00s, acc=0.017 m/s^2, jerk=-0.657 m/s^3
+    Trace 210: t=21.10s, acc=-0.099 m/s^2, jerk=-1.167 m/s^3
+    Trace 211: t=21.20s, acc=-0.049 m/s^2, jerk=0.505 m/s^3
+    Trace 212: t=21.30s, acc=-0.105 m/s^2, jerk=-0.562 m/s^3
+    Trace 213: t=21.40s, acc=0.208 m/s^2, jerk=3.131 m/s^3
+    Trace 214: t=21.50s, acc=0.502 m/s^2, jerk=2.939 m/s^3
+    Trace 215: t=21.60s, acc=0.577 m/s^2, jerk=0.747 m/s^3
+    Trace 216: t=21.70s, acc=0.668 m/s^2, jerk=0.908 m/s^3
+    Trace 217: t=21.80s, acc=0.628 m/s^2, jerk=-0.393 m/s^3
+    Trace 218: t=21.90s, acc=0.409 m/s^2, jerk=-2.188 m/s^3
+    Trace 219: t=22.00s, acc=0.240 m/s^2, jerk=-1.696 m/s^3
+    Trace 220: t=22.10s, acc=-0.284 m/s^2, jerk=-5.238 m/s^3
+    Trace 221: t=22.20s, acc=-0.608 m/s^2, jerk=-3.235 m/s^3
+    Trace 222: t=22.30s, acc=-0.412 m/s^2, jerk=1.960 m/s^3
+    Trace 223: t=22.40s, acc=-0.255 m/s^2, jerk=1.561 m/s^3
+    Trace 224: t=22.50s, acc=-0.147 m/s^2, jerk=1.084 m/s^3
+[ref] step=225, current_s=0.00, current_lat=2.21, active_lat=3.50, clusters=[4.3,11.5] lat=3.50
+[offset] step=225, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[4.3,11.5], ratio=0.25
+[offset] step=225, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[4.3,11.5], ratio=0.25
+[offset] step=225, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[4.3,11.5], ratio=0.25
+[ref0] step=225, path_s=0.00, ref_lat=2.40, ref_speed=5.556
+[offset] step=225, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[4.3,11.5], ratio=0.25
+[offset] step=225, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[4.3,11.5], ratio=0.25
+[offset] step=225, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[4.3,11.5], ratio=0.25
+[offset] step=225, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[4.3,11.5], ratio=0.25
+[offset] step=225, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[4.3,11.5], ratio=0.25
+[offset] step=225, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[4.3,11.5], ratio=0.25
+[offset] step=225, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[4.3,11.5], ratio=0.25
+[offset] step=225, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[4.3,11.5], ratio=0.25
+[offset] step=225, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[4.3,11.5], ratio=0.25
+[offset] step=225, path_s=0.00, bounds=(3.97,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.97, target=2.40, cluster=[4.3,11.5], ratio=0.25
+[agent] step=225, queue_len=136, car_x=47.05, car_y=-3.94, car_yaw=172.801, car_v=3.838, ref_x=47.05, ref_y=-3.94, ref_yaw=162.408, ref_v=5.556
+[main] step=225, actual=(46.67, -3.89, yaw=172.889, v=3.824), pred=(46.67, -3.89, yaw=172.391, v=3.897), vx=-3.801, vy=0.421, omega=1.670, obstacles=2, steer_cmd=0.019, acc_cmd=0.589, carla_steer=0.028, throttle=0.198, brake=0.000
+    Trace 225: t=22.60s, acc=-0.141 m/s^2, jerk=0.064 m/s^3
+    Trace 226: t=22.70s, acc=-0.093 m/s^2, jerk=0.476 m/s^3
+    Trace 227: t=22.80s, acc=-0.078 m/s^2, jerk=0.146 m/s^3
+    Trace 228: t=22.90s, acc=-0.302 m/s^2, jerk=-2.233 m/s^3
+    Trace 229: t=23.00s, acc=-0.250 m/s^2, jerk=0.514 m/s^3
+    Trace 230: t=23.10s, acc=-0.251 m/s^2, jerk=-0.012 m/s^3
+    Trace 231: t=23.20s, acc=0.382 m/s^2, jerk=6.335 m/s^3
+    Trace 232: t=23.30s, acc=0.262 m/s^2, jerk=-1.196 m/s^3
+    Trace 233: t=23.40s, acc=0.413 m/s^2, jerk=1.503 m/s^3
+    Trace 234: t=23.50s, acc=0.128 m/s^2, jerk=-2.847 m/s^3
+    Trace 235: t=23.60s, acc=-0.109 m/s^2, jerk=-2.371 m/s^3
+    Trace 236: t=23.70s, acc=-0.240 m/s^2, jerk=-1.312 m/s^3
+    Trace 237: t=23.80s, acc=-0.704 m/s^2, jerk=-4.632 m/s^3
+    Trace 238: t=23.90s, acc=-1.294 m/s^2, jerk=-5.906 m/s^3
+    Trace 239: t=24.00s, acc=-1.713 m/s^2, jerk=-4.189 m/s^3
+    Trace 240: t=24.10s, acc=-1.806 m/s^2, jerk=-0.931 m/s^3
+    Trace 241: t=24.20s, acc=-1.768 m/s^2, jerk=0.381 m/s^3
+    Trace 242: t=24.30s, acc=-1.550 m/s^2, jerk=2.183 m/s^3
+    Trace 243: t=24.40s, acc=-1.442 m/s^2, jerk=1.078 m/s^3
+    Trace 244: t=24.50s, acc=-1.291 m/s^2, jerk=1.514 m/s^3
+    Trace 245: t=24.60s, acc=-0.850 m/s^2, jerk=4.403 m/s^3
+    Trace 246: t=24.70s, acc=-0.074 m/s^2, jerk=7.767 m/s^3
+    Trace 247: t=24.80s, acc=0.531 m/s^2, jerk=6.051 m/s^3
+    Trace 248: t=24.90s, acc=0.883 m/s^2, jerk=3.519 m/s^3
+    Trace 249: t=25.00s, acc=0.870 m/s^2, jerk=-0.129 m/s^3
+[ref] step=250, current_s=0.00, current_lat=0.25, active_lat=3.50, clusters=[3.7,8.1] lat=3.50
+[offset] step=250, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=250, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=250, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[ref0] step=250, path_s=0.00, ref_lat=0.47, ref_speed=4.883
+[offset] step=250, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=250, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=250, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=250, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=250, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=250, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=250, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=250, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=250, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=250, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[agent] step=250, queue_len=132, car_x=38.87, car_y=-2.02, car_yaw=173.467, car_v=2.790, ref_x=38.87, ref_y=-2.02, ref_yaw=178.712, ref_v=4.883
+[main] step=250, actual=(38.59, -2.01, yaw=174.426, v=2.855), pred=(38.59, -1.99, yaw=174.301, v=2.899), vx=-2.855, vy=0.002, omega=9.014, obstacles=2, steer_cmd=0.113, acc_cmd=1.088, carla_steer=0.161, throttle=0.221, brake=0.000
+    Trace 250: t=25.10s, acc=0.648 m/s^2, jerk=-2.223 m/s^3
+    Step 250: pos=(38.6, -2.0), speed=10.3 km/h, dist=256.2m, steer_rate=0.056 rad/s
+    Trace 251: t=25.20s, acc=0.478 m/s^2, jerk=-1.705 m/s^3
+    Trace 252: t=25.30s, acc=0.308 m/s^2, jerk=-1.695 m/s^3
+    Trace 253: t=25.40s, acc=0.111 m/s^2, jerk=-1.966 m/s^3
+    Trace 254: t=25.50s, acc=0.070 m/s^2, jerk=-0.410 m/s^3
+    Trace 255: t=25.60s, acc=0.109 m/s^2, jerk=0.385 m/s^3
+    Trace 256: t=25.70s, acc=0.328 m/s^2, jerk=2.192 m/s^3
+    Trace 257: t=25.80s, acc=0.585 m/s^2, jerk=2.568 m/s^3
+    Trace 258: t=25.90s, acc=0.566 m/s^2, jerk=-0.186 m/s^3
+    Trace 259: t=26.00s, acc=0.384 m/s^2, jerk=-1.824 m/s^3
+    Trace 260: t=26.10s, acc=0.210 m/s^2, jerk=-1.744 m/s^3
+    Trace 261: t=26.20s, acc=0.087 m/s^2, jerk=-1.225 m/s^3
+    Trace 262: t=26.30s, acc=0.028 m/s^2, jerk=-0.589 m/s^3
+    Trace 263: t=26.40s, acc=0.033 m/s^2, jerk=0.045 m/s^3
+    Trace 264: t=26.50s, acc=0.074 m/s^2, jerk=0.414 m/s^3
+    Trace 265: t=26.60s, acc=0.108 m/s^2, jerk=0.341 m/s^3
+    Trace 266: t=26.70s, acc=0.041 m/s^2, jerk=-0.673 m/s^3
+    Trace 267: t=26.80s, acc=-0.167 m/s^2, jerk=-2.079 m/s^3
+    Trace 268: t=26.90s, acc=-0.416 m/s^2, jerk=-2.491 m/s^3
+    Trace 269: t=27.00s, acc=-0.555 m/s^2, jerk=-1.392 m/s^3
+    Trace 270: t=27.10s, acc=-0.610 m/s^2, jerk=-0.545 m/s^3
+    Trace 271: t=27.20s, acc=-0.421 m/s^2, jerk=1.884 m/s^3
+    Trace 272: t=27.30s, acc=-0.164 m/s^2, jerk=2.574 m/s^3
+    Trace 273: t=27.40s, acc=0.051 m/s^2, jerk=2.153 m/s^3
+    Trace 274: t=27.50s, acc=0.152 m/s^2, jerk=1.002 m/s^3
+[ref] step=275, current_s=0.00, current_lat=0.12, active_lat=3.50, clusters=[3.7,8.1] lat=3.50
+[offset] step=275, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=275, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=275, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[ref0] step=275, path_s=0.00, ref_lat=0.47, ref_speed=5.199
+[offset] step=275, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=275, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=275, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=275, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=275, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=275, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=275, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=275, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=275, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=275, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[agent] step=275, queue_len=128, car_x=31.24, car_y=-1.66, car_yaw=174.890, car_v=2.994, ref_x=31.24, ref_y=-1.66, ref_yaw=176.063, ref_v=5.199
+[main] step=275, actual=(30.94, -1.63, yaw=174.676, v=3.008), pred=(30.94, -1.63, yaw=174.575, v=3.058), vx=-2.989, vy=0.337, omega=-2.816, obstacles=2, steer_cmd=-0.022, acc_cmd=0.646, carla_steer=-0.031, throttle=0.189, brake=0.000
+    Trace 275: t=27.60s, acc=0.144 m/s^2, jerk=-0.076 m/s^3
+    Trace 276: t=27.70s, acc=0.106 m/s^2, jerk=-0.374 m/s^3
+    Trace 277: t=27.80s, acc=-0.167 m/s^2, jerk=-2.736 m/s^3
+    Trace 278: t=27.90s, acc=-0.278 m/s^2, jerk=-1.109 m/s^3
+    Trace 279: t=28.00s, acc=-0.378 m/s^2, jerk=-1.000 m/s^3
+    Trace 280: t=28.10s, acc=-0.424 m/s^2, jerk=-0.459 m/s^3
+    Trace 281: t=28.20s, acc=-0.243 m/s^2, jerk=1.812 m/s^3
+    Trace 282: t=28.30s, acc=0.067 m/s^2, jerk=3.096 m/s^3
+    Trace 283: t=28.40s, acc=0.515 m/s^2, jerk=4.478 m/s^3
+    Trace 284: t=28.50s, acc=0.768 m/s^2, jerk=2.531 m/s^3
+    Trace 285: t=28.60s, acc=0.734 m/s^2, jerk=-0.334 m/s^3
+    Trace 286: t=28.70s, acc=0.677 m/s^2, jerk=-0.571 m/s^3
+    Trace 287: t=28.80s, acc=0.584 m/s^2, jerk=-0.936 m/s^3
+    Trace 288: t=28.90s, acc=0.362 m/s^2, jerk=-2.219 m/s^3
+    Trace 289: t=29.00s, acc=0.038 m/s^2, jerk=-3.237 m/s^3
+    Trace 290: t=29.10s, acc=-0.027 m/s^2, jerk=-0.651 m/s^3
+    Trace 291: t=29.20s, acc=-0.034 m/s^2, jerk=-0.073 m/s^3
+    Trace 292: t=29.30s, acc=-0.024 m/s^2, jerk=0.099 m/s^3
+    Trace 293: t=29.40s, acc=-0.135 m/s^2, jerk=-1.106 m/s^3
+    Trace 294: t=29.50s, acc=-0.209 m/s^2, jerk=-0.740 m/s^3
+    Trace 295: t=29.60s, acc=-0.213 m/s^2, jerk=-0.037 m/s^3
+    Trace 296: t=29.70s, acc=-0.133 m/s^2, jerk=0.793 m/s^3
+    Trace 297: t=29.80s, acc=-0.221 m/s^2, jerk=-0.876 m/s^3
+    Trace 298: t=29.90s, acc=-0.182 m/s^2, jerk=0.393 m/s^3
+    Trace 299: t=30.00s, acc=-0.105 m/s^2, jerk=0.764 m/s^3
+[ref] step=300, current_s=0.00, current_lat=0.64, active_lat=3.50, clusters=[3.7,8.1] lat=3.50
+[offset] step=300, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=300, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=300, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[ref0] step=300, path_s=0.00, ref_lat=0.47, ref_speed=5.472
+[offset] step=300, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=300, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=300, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=300, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=300, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=300, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=300, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=300, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=300, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[offset] step=300, path_s=0.00, bounds=(0.47,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=0.47, target=0.47, cluster=[3.7,8.1], ratio=0.25
+[agent] step=300, queue_len=124, car_x=23.53, car_y=-1.69, car_yaw=-176.767, car_v=3.116, ref_x=23.53, ref_y=-1.69, ref_yaw=-162.751, ref_v=5.472
+[main] step=300, actual=(23.22, -1.71, yaw=-176.659, v=3.112), pred=(23.22, -1.71, yaw=-176.852, v=3.177), vx=-3.104, vy=-0.218, omega=0.646, obstacles=2, steer_cmd=0.014, acc_cmd=0.607, carla_steer=0.020, throttle=0.196, brake=0.000
+    Trace 300: t=30.10s, acc=-0.043 m/s^2, jerk=0.621 m/s^3
+    Step 300: pos=(23.2, -1.7), speed=11.2 km/h, dist=240.9m, steer_rate=0.161 rad/s
+    Trace 301: t=30.20s, acc=-0.291 m/s^2, jerk=-2.481 m/s^3
+    Trace 302: t=30.30s, acc=-0.801 m/s^2, jerk=-5.093 m/s^3
+    Trace 303: t=30.40s, acc=-1.256 m/s^2, jerk=-4.552 m/s^3
+    Trace 304: t=30.50s, acc=-1.280 m/s^2, jerk=-0.240 m/s^3
+    Trace 305: t=30.60s, acc=-0.967 m/s^2, jerk=3.129 m/s^3
+    Trace 306: t=30.70s, acc=0.083 m/s^2, jerk=10.498 m/s^3
+    Trace 307: t=30.80s, acc=0.783 m/s^2, jerk=7.003 m/s^3
+    Trace 308: t=30.90s, acc=1.172 m/s^2, jerk=3.889 m/s^3
+    Trace 309: t=31.00s, acc=1.403 m/s^2, jerk=2.305 m/s^3
+    Trace 310: t=31.10s, acc=0.609 m/s^2, jerk=-7.932 m/s^3
+    Trace 311: t=31.20s, acc=-0.599 m/s^2, jerk=-12.084 m/s^3
+    Trace 312: t=31.30s, acc=-1.137 m/s^2, jerk=-5.375 m/s^3
+    Trace 313: t=31.40s, acc=-1.340 m/s^2, jerk=-2.033 m/s^3
+    Trace 314: t=31.50s, acc=-1.321 m/s^2, jerk=0.193 m/s^3
+    Trace 315: t=31.60s, acc=-1.026 m/s^2, jerk=2.950 m/s^3
+    Trace 316: t=31.70s, acc=-0.656 m/s^2, jerk=3.699 m/s^3
+    Trace 317: t=31.80s, acc=-0.071 m/s^2, jerk=5.845 m/s^3
+    Trace 318: t=31.90s, acc=0.457 m/s^2, jerk=5.289 m/s^3
+    Trace 319: t=32.00s, acc=0.698 m/s^2, jerk=2.402 m/s^3
+    Trace 320: t=32.10s, acc=0.673 m/s^2, jerk=-0.251 m/s^3
+    Trace 321: t=32.20s, acc=0.526 m/s^2, jerk=-1.462 m/s^3
+    Trace 322: t=32.30s, acc=0.391 m/s^2, jerk=-1.350 m/s^3
+    Trace 323: t=32.40s, acc=0.344 m/s^2, jerk=-0.479 m/s^3
+    Trace 324: t=32.50s, acc=0.332 m/s^2, jerk=-0.115 m/s^3
+[ref] step=325, current_s=0.00, current_lat=2.30, active_lat=2.40, clusters=[4.6,14.7] lat=3.50
+[offset] step=325, path_s=0.00, bounds=(3.95,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.95, target=2.40, cluster=[4.6,14.7], ratio=0.25
+[offset] step=325, path_s=0.00, bounds=(3.95,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.95, target=2.40, cluster=[4.6,14.7], ratio=0.25
+[offset] step=325, path_s=0.00, bounds=(3.95,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.95, target=2.40, cluster=[4.6,14.7], ratio=0.25
+[ref0] step=325, path_s=0.00, ref_lat=2.40, ref_speed=5.556
+[offset] step=325, path_s=0.00, bounds=(3.95,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.95, target=2.40, cluster=[4.6,14.7], ratio=0.25
+[offset] step=325, path_s=0.00, bounds=(3.95,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.95, target=2.40, cluster=[4.6,14.7], ratio=0.25
+[offset] step=325, path_s=0.00, bounds=(3.95,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.95, target=2.40, cluster=[4.6,14.7], ratio=0.25
+[offset] step=325, path_s=0.00, bounds=(3.95,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.95, target=2.40, cluster=[4.6,14.7], ratio=0.25
+[offset] step=325, path_s=0.00, bounds=(3.95,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.95, target=2.40, cluster=[4.6,14.7], ratio=0.25
+[offset] step=325, path_s=0.00, bounds=(3.95,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.95, target=2.40, cluster=[4.6,14.7], ratio=0.25
+[offset] step=325, path_s=0.00, bounds=(3.95,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.95, target=2.40, cluster=[4.6,14.7], ratio=0.25
+[offset] step=325, path_s=0.00, bounds=(3.95,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.95, target=2.40, cluster=[4.6,14.7], ratio=0.25
+[offset] step=325, path_s=0.00, bounds=(3.95,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.95, target=2.40, cluster=[4.6,14.7], ratio=0.25
+[offset] step=325, path_s=0.00, bounds=(3.95,0.47), profile=1.00, pass_lat=3.50, desired=2.40, avail=3.95, target=2.40, cluster=[4.6,14.7], ratio=0.25
+[agent] step=325, queue_len=120, car_x=16.86, car_y=-3.29, car_yaw=-169.274, car_v=2.784, ref_x=16.86, ref_y=-3.29, ref_yaw=179.859, ref_v=5.556
+[main] step=325, actual=(16.58, -3.32, yaw=-170.438, v=2.818), pred=(16.59, -3.35, yaw=-170.500, v=2.889), vx=-2.815, vy=-0.139, omega=-12.459, obstacles=2, steer_cmd=-0.138, acc_cmd=1.051, carla_steer=-0.197, throttle=0.217, brake=0.000
+    Trace 325: t=32.60s, acc=0.338 m/s^2, jerk=0.062 m/s^3
+    Trace 326: t=32.70s, acc=0.359 m/s^2, jerk=0.208 m/s^3
+    Trace 327: t=32.80s, acc=0.348 m/s^2, jerk=-0.113 m/s^3
+    Trace 328: t=32.90s, acc=0.312 m/s^2, jerk=-0.361 m/s^3
+    Trace 329: t=33.00s, acc=0.264 m/s^2, jerk=-0.482 m/s^3
+    Trace 330: t=33.10s, acc=0.217 m/s^2, jerk=-0.467 m/s^3
+    Trace 331: t=33.20s, acc=0.179 m/s^2, jerk=-0.378 m/s^3
+    Trace 332: t=33.30s, acc=0.151 m/s^2, jerk=-0.280 m/s^3
+    Trace 333: t=33.40s, acc=0.130 m/s^2, jerk=-0.212 m/s^3
+    Trace 334: t=33.50s, acc=0.112 m/s^2, jerk=-0.174 m/s^3
+    Trace 335: t=33.60s, acc=0.097 m/s^2, jerk=-0.151 m/s^3
+    Trace 336: t=33.70s, acc=0.083 m/s^2, jerk=-0.140 m/s^3
+    Trace 337: t=33.80s, acc=0.068 m/s^2, jerk=-0.154 m/s^3
+    Trace 338: t=33.90s, acc=0.056 m/s^2, jerk=-0.123 m/s^3
+    Trace 339: t=34.00s, acc=-0.030 m/s^2, jerk=-0.855 m/s^3
+    Trace 340: t=34.10s, acc=-0.095 m/s^2, jerk=-0.648 m/s^3
+    Trace 341: t=34.20s, acc=-0.021 m/s^2, jerk=0.736 m/s^3
+    Trace 342: t=34.30s, acc=0.012 m/s^2, jerk=0.328 m/s^3
+    Trace 343: t=34.40s, acc=-0.080 m/s^2, jerk=-0.921 m/s^3
+    Trace 344: t=34.50s, acc=-0.187 m/s^2, jerk=-1.061 m/s^3
+    Trace 345: t=34.60s, acc=-0.091 m/s^2, jerk=0.956 m/s^3
+    Trace 346: t=34.70s, acc=0.014 m/s^2, jerk=1.046 m/s^3
+    Trace 347: t=34.80s, acc=-0.045 m/s^2, jerk=-0.586 m/s^3
+    Trace 348: t=34.90s, acc=-0.137 m/s^2, jerk=-0.925 m/s^3
+    Trace 349: t=35.00s, acc=-0.045 m/s^2, jerk=0.921 m/s^3

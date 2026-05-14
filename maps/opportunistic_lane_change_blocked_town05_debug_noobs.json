@@ -1,0 +1,28 @@
+{
+  "display_name": "Town05 受阻条件下的择机变道 Debug No Obstacles",
+  "carla_map": "Town05",
+  "start_idx": 299,
+  "end_idx": 62,
+  "arrival_distance_m": 3.0,
+  "target_v_kmh": 20.0,
+  "sample_res": 2.0,
+  "trajectory_xlim": [
+    -225,
+    150
+  ],
+  "trajectory_ylim": [
+    -15,
+    12
+  ],
+  "force_reload_world": true,
+  "route_draw_life_time": 3600.0,
+  "draw_route_debug": true,
+  "enable_obstacle_avoidance": false,
+  "enable_obstacle_reference_shaping": false,
+  "spawn_static_obstacles": false,
+  "static_obstacle_route_groups": [],
+  "static_obstacles": [],
+  "pedestrian_crossings": [],
+  "scripted_vehicle_obstacles": [],
+  "max_sim_time_s": 80.0
+}
